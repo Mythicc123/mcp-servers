@@ -148,7 +148,7 @@ server.setRequestHandler(ListToolsRequestSchema, async () => {
       },
       {
         name: "get_nicknames",
-        description: "Return the nickname-to-legal-name map (e.g. Meeko → Michael). Use when a person's display name may differ from their Planning Center first name.",
+        description: "Return the nickname-to-legal-name map (e.g. Sam → Samantha). Use when a person's display name may differ from their Planning Center first name.",
         inputSchema: { type: "object", properties: {} },
       },
       {
