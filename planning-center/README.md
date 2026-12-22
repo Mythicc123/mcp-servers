@@ -17,7 +17,7 @@ Managing a church music roster across multiple Sundays means regularly cross-ref
 | `get_unassigned_slots` | Surfaces team positions with no one rostered across upcoming services |
 | `get_team_positions` | Lists all team positions (e.g. Worship Leader 1, Backup Vocals) for a service type |
 | `get_team_position_members` | Lists the people eligible for a given team position — the candidate pool for name matching |
-| `get_nicknames` | Returns the sheet-alias → canonical-first-name map (e.g. `Meeko → Michael`) |
+| `get_nicknames` | Returns the sheet-alias → canonical-first-name map (e.g. `Sam → Samantha`) |
 
 ### Write tool
 
@@ -117,7 +117,7 @@ Restart Claude Desktop. The tools will appear in the hammer icon menu.
 
 **4. Nicknames**
 
-`nicknames.json` at the server root is a flat `{ alias: canonical_first_name }` map. It's loaded live on every `get_nicknames` call — no rebuild or restart needed when you add an entry. Only add an entry when the direct first-name match fails because the sheet alias differs from the PCO first-name.
+Copy `nicknames.example.json` to `nicknames.json` (git ignores it, because it holds real names). It is a flat `{ alias: canonical_first_name }` map. It's loaded live on every `get_nicknames` call — no rebuild or restart needed when you add an entry. Only add an entry when the direct first-name match fails because the sheet alias differs from the PCO first-name.
 
 ## Key Decisions
 
